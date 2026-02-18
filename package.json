@@ -135,7 +135,7 @@
     "redux": "3.5.2",
     "redux-router": "1.0.0-beta8",
     "redux-thunk": "2.1.0",
-    "request": "2.73.0",
+    "request": "2.88.2",
     "sequelize": "3.23.6",
     "umzug": "1.11.0",
     "winston": "2.2.0"
